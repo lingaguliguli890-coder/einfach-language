@@ -1,0 +1,4 @@
+# Variablen Beispiel
+variable x = 10;
+variable y = 20;
+drucke x + y;

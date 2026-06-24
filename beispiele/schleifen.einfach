@@ -1,0 +1,15 @@
+# Schleifen Beispiel - While und For
+
+# While Schleife
+variable i = 1;
+waehrend (i <= 5) {
+    drucke i;
+    i = i + 1;
+}
+
+drucke "---";
+
+# For Schleife (iteriere ueber Liste)
+fuer (n in 1) {
+    drucke n;
+}

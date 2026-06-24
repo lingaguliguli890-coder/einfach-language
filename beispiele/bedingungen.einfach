@@ -1,0 +1,21 @@
+# Bedingungen Beispiel
+
+variable alter = 18;
+
+wenn (alter >= 18) {
+    drucke "Du bist ein Erwachsener";
+} sonst {
+    drucke "Du bist noch ein Kind";
+}
+
+variable noten = 85;
+
+wenn (noten >= 90) {
+    drucke "Note: A";
+} sonst wenn (noten >= 80) {
+    drucke "Note: B";
+} sonst wenn (noten >= 70) {
+    drucke "Note: C";
+} sonst {
+    drucke "Note: F";
+}

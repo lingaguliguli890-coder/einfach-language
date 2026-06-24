@@ -1,0 +1,15 @@
+# Funktionen Beispiel
+
+funktion quadrat(x) {
+    zurueck x * x;
+}
+
+funktion addiere(a, b) {
+    zurueck a + b;
+}
+
+variable ergebnis1 = quadrat(5);
+drucke ergebnis1;
+
+variable ergebnis2 = addiere(3, 7);
+drucke ergebnis2;
